@@ -1,0 +1,14 @@
+# Unreal makes these again by itself
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Build/
+__pycache__/
+*.pyc
+
+# Settings for this computer only
+/.claude/
+/.mcp.json
+/.vs/
+/.vscode/

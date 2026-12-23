@@ -1,2 +1,10 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Never change line endings inside these
+*.uasset binary
+*.umap binary
+*.glb binary
+*.wav binary
+*.png binary
+*.jpg binary
